@@ -5,7 +5,7 @@ A production-quality Dead by Daylight inspired game mode for PaperMC 1.21.x
 ## 📋 Project Overview
 
 CosmosDBD is an asymmetric multiplayer game mode where one player is the **Killer** (hunter) and up to 4 players are **Survivors** (hunted). The core objective is simple:
-- **Survivors**: Repair 7 generators and escape
+- **Survivors**: Repair 5 generators and escape
 - **Killer**: Hook survivors 3 times to eliminate them
 
 ---
