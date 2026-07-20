@@ -1,0 +1,46 @@
+# CosmosDBD Configuration
+# Configuration for the Dead by Daylight inspired game mode
+
+# Game settings
+game:
+  max-players-per-game: 5          # 1 killer + 4 survivors
+  min-players-to-start: 5          # Minimum players to start match
+  lobby-countdown-seconds: 30      # Countdown before match starts
+  match-timeout-minutes: 30        # Max duration of a match
+
+# Generator settings
+generators:
+  total-generators: 7              # Total generators on map
+  required-to-escape: 5            # How many must be repaired to open gates
+  repair:
+    base-time-seconds: 80          # Time to repair one generator
+    skill-check-frequency: 3        # Frequency of skill checks (1-10)
+    skill-check-duration-ticks: 40  # Ticks to complete skill check (20 ticks = 1 second)
+
+# Hook system settings
+hooks:
+  total-hooks: 16                  # Total hooks placed on map
+  stages:
+    stage-1-duration-seconds: 60   # How long on first hook stage
+    stage-2-duration-seconds: 60   # How long on second hook stage
+    stage-3-instant-death: true    # Third stage kills instantly
+
+# Killer settings
+killer:
+  speed-multiplier: 1.0            # Movement speed multiplier (1.0 = normal)
+  lunge-cooldown-seconds: 3        # Cooldown between attack lunges
+
+# Exit gates settings
+gates:
+  total-gates: 2                   # Number of exit gates
+  power-time-seconds: 20           # Time to power/open exit gates
+
+# Endgame collapse settings
+endgame:
+  collapse-delay-seconds: 120      # Delay before collapse starts after all gens done
+  collapse-damage-per-second: 1    # Damage per second during collapse
+
+# Debug settings
+debug:
+  debug-mode: false                # Enable debug features
+  log-events: false                # Log all events (verbose)
