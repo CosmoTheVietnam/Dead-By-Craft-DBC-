@@ -1,0 +1,13 @@
+name: DeadByCraft
+version: 1.0.0
+main: com.cosmos.dbd.CosmosDBDPlugin
+
+api-version: '1.21'
+
+author: CosmoTheVietnam
+
+description: Dead by Daylight but in Minecraft
+
+website: https://github.com/CosmoTheVietnam/Dead-By-Craft-DBC
+
+load: POSTWORLD
